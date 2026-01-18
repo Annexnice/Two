@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard | Express DHL</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+  <div class="main-header-inner">
+
+    <div class="main-logo">
+      Express DHL
+      <!-- <img src="assets/logo.png" alt="Express DHL"> -->
+    </div>
+
+    <div class="main-hamburger" id="mainHamburger">☰</div>
+
+    <nav class="main-nav" id="mainNav">
+  <a href="home.html">Home</a>
+
+  <!-- AUTH LINKS -->
+  <a href="login.html" id="authLink" class="nav-auth">Login / Sign Up</a>
+
+  <!-- DASHBOARD -->
+  <a href="dashboard.html" id="dashboardLink" style="display:none;">Dashboard</a>
+
+  <!-- LOGOUT -->
+  <a href="#" id="logoutLink" style="display:none;">Logout</a>
+</nav>
+
+
+
+  </div>
+</header>
+
+
+
+<!-- DASHBOARD -->
+<section class="dashboard">
+  <div class="container">
+
+    <!-- USER INFO -->
+    <div class="dash-card">
+      <h2>Welcome, User</h2>
+      <p>Email: user@email.com</p>
+      <p>Account Status: <strong>Verified</strong></p>
+    </div>
+
+    <!-- BEFORE PAYMENT / BEFORE APPROVAL -->
+    <div class="dash-card highlight">
+      <h3>Create Shipment</h3>
+      <p>Make payment to receive your tracking ID.</p>
+
+      <div class="payment-box">
+        <p><strong>Payment Method:</strong> Bitcoin</p>
+        <p>
+          <strong>BTC Address:</strong><br>
+          <span class="btc">bc1qxxxxxxxxxxxxxxxxxxxxxxxx</span>
+        </p>
+
+        <p class="muted">
+          After payment, wait for admin approval to activate tracking.
+        </p>
+
+        <button class="cta-btn">I Have Made Payment</button>
+      </div>
+    </div>
+
+
+    <!-- AFTER PAYMENT / ADMIN APPROVAL -->
+    <div class="dash-card">
+      <h3>Your Shipment</h3>
+
+      <div class="shipment-grid">
+        <div>
+          <small>Tracking ID</small>
+          <h4>DHLX-12345678</h4>
+        </div>
+
+        <div>
+          <small>Status</small>
+          <h4>In Transit</h4>
+        </div>
+
+        <div>
+          <small>Current Location</small>
+          <h4>Frankfurt, Germany</h4>
+        </div>
+      </div>
+
+      <!-- PROGRESS -->
+      <div class="progress">
+        <div class="step done">Picked Up</div>
+        <div class="step done">In Transit</div>
+        <div class="step">Out for Delivery</div>
+        <div class="step">Delivered</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<script src="Dashboard.js"></script>
+<script src="Header.js"></script>
+<script>
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,383 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #222;
+}
+
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  background: #fff;
+  padding: 70px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: #ffcc00;
+  padding: 14px 26px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+/* IMAGE PLACEHOLDER */
+.image-placeholder {
+  background: #e5e7eb;
+  height: 260px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.image-placeholder.small {
+  height: 140px;
+}
+
+/* TRACKING */
+.tracking {
+  padding: 60px 0;
+}
+
+.tracking-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  text-align: center;
+}
+
+.tracking-card form {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.tracking-card input {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.tracking-card button {
+  padding: 14px 24px;
+  background: #ffcc00;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* RESULT */
+.hidden {
+  display: none;
+}
+
+.summary-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  background: #fff;
+  padding: 25px;
+  border-left: 5px solid #ffcc00;
+  margin-top: 30px;
+}
+
+.progress {
+  display: flex;
+  margin-top: 30px;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-bottom: 3px solid #ccc;
+}
+
+.step.done {
+  border-color: #ffcc00;
+  font-weight: 600;
+}
+
+/* SERVICES */
+.services {
+  background: #fff;
+  padding: 70px 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.service-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* TRUST */
+.trust {
+  background: #ffcc00;
+  padding: 50px 0;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  text-align: center;
+}
+
+.trust h3 {
+  font-size: 2rem;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #111;
+  color: #bbb;
+  padding: 40px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .tracking-card form {
+    flex-direction: column;
+  }
+}
+
+
+/* AUTH SECTION */
+.auth-section {
+  padding: 80px 0;
+  background: #f4f6f8;
+}
+
+.auth-card {
+  max-width: 400px;
+  margin: auto;
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-card input {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.auth-card button {
+  padding: 12px;
+  background: #ffcc00;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.auth-card p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+.auth-card p a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+.muted {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.switch {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.admin-title {
+  margin-bottom: 25px;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-group.checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+/* HEADER BASE */
+
+.main-header {
+  background: #ffcc00;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-header-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.main-logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* NAV DESKTOP */
+.main-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+/* HAMBURGER */
+.main-hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .main-hamburger {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    margin-top: 15px;
+  }
+
+  .main-nav.active {
+    display: flex;
+  }
+
+  .main-header-inner {
+    flex-wrap: wrap;
+  }
+
+  .main-nav a {
+    padding: 10px 0;
+    border-top: 1px solid rgba(0,0,0,0.2);
+  }
+}
+
+
+/* Login / Signup link */
+.nav-auth {
+  font-weight: 600;
+  border: 1.5px solid #000;
+  padding: 8px 14px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.nav-auth:hover {
+  background: #000;
+  color: #ffcc00;
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .nav-auth {
+    margin-top: 12px;
+    text-align: center;
+  }
+}
+
+.logo img {
+  height: 40px;   /* controls logo size */
+  width: auto;    /* keeps it proportional */
+  display: block;
+}
